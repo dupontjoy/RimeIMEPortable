@@ -19,7 +19,7 @@ set "version_file=versions_Cangjie5dict.txt"
 :menu
 
 call :testGHmirror
-call :aniu
+call :pure.trime.yaml
 call :check_version
 if "%need_update%"=="1" (
     call :update_cangjie5_dict
@@ -208,9 +208,9 @@ if exist "%cd%\..\weasel\WeaselDeployer.exe" (
 )
 goto :eof
 
-:aniu
-echo обть aniu.trime.yaml
-%Curl_Download% -O "%GH_PROXY%https://github.com/goodaniu/rime-wubi091/raw/refs/heads/main/aniu.trime.yaml"
+:pure.trime.yaml
+echo обть pure.trime.yaml
+%Curl_Download% -O "%GH_PROXY%https://github.com/wallleap/huma-rime-config/raw/refs/heads/main/pure.trime.yaml"
 goto :eof
 
 :end
